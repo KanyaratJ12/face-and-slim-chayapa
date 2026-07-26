@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="th" data-lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- ============================================================
+       SEO / META
+       PLACEHOLDER: เปลี่ยน CANONICAL_URL และ OG image เป็น URL จริงก่อนเผยแพร่
+       ============================================================ -->
+  <title>Face &amp; Slim by Chayapa | นวดดูแลรูปร่างและกระชับสัดส่วน หัวหิน</title>
+  <meta name="description" content="Face &amp; Slim by Chayapa ให้บริการนวดดูแลรูปร่าง กระชับสัดส่วน และดูแลบริเวณเฉพาะจุดในหัวหิน สอบถามโปรแกรม ราคา และจองคิวทาง LINE" />
+  <link rel="canonical" href="https://example.com/" /><!-- PLACEHOLDER: canonical URL -->
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Face &amp; Slim by Chayapa | นวดดูแลรูปร่างและกระชับสัดส่วน หัวหิน" />
+  <meta property="og:description" content="นวดดูแลรูปร่าง กระชับสัดส่วน และดูแลบริเวณเฉพาะจุดในหัวหิน สอบถามและจองคิวทาง LINE" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:url" content="https://example.com/" /><!-- PLACEHOLDER -->
+  <meta property="og:image" content="https://example.com/og-image.jpg" /><!-- PLACEHOLDER: Facebook preview image 1200x630 -->
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Face &amp; Slim by Chayapa | หัวหิน" />
+  <meta name="twitter:description" content="นวดดูแลรูปร่างและกระชับสัดส่วนในหัวหิน จองคิวทาง LINE" />
+  <meta name="twitter:image" content="https://example.com/og-image.jpg" /><!-- PLACEHOLDER -->
+
+  <meta name="theme-color" content="#FCF9F7" />
+
+  <!-- Google Fonts: Noto Sans Thai (body), Prompt (Thai headings), Cormorant Garamond (EN serif accent) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Noto+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ============================================================
+       JSON-LD LocalBusiness Structured Data
+       PLACEHOLDER: ไม่ใส่ address, telephone, openingHours, priceRange,
+       rating หรือ review จนกว่าจะมีข้อมูลจริง — เติมค่าที่ทำเครื่องหมาย
+       PLACEHOLDER ด้านล่างก่อนเผยแพร่ แล้วลบคอมเมนต์นี้
+       ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HealthAndBeautyBusiness",
+    "name": "Face & Slim by Chayapa",
+    "description": "นวดดูแลรูปร่าง กระชับสัดส่วน และดูแลบริเวณเฉพาะจุดในหัวหิน",
+    "url": "https://example.com/",
+    "image": "https://example.com/og-image.jpg",
+    "areaServed": {
+      "@type": "City",
+      "name": "Hua Hin"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Hua Hin",
+      "addressRegion": "Prachuap Khiri Khan",
+      "addressCountry": "TH"
+    },
+    "sameAs": [
+      "https://www.facebook.com/p/Face-and-Slim-Hua-Hin-100063665375594/"
+    ]
+  }
+  </script>
+</head>
+
+<!--
+  ============================================================
+  BILINGUAL (TH / EN)
+  - หน้าเว็บเริ่มต้นเป็นภาษาไทย ทุก element ที่มีข้อความมี data-en=""
+    เก็บคำแปลอังกฤษไว้ ปุ่ม TH/EN บนเมนูสลับได้ (ดู script.js)
+  - ต้องการแก้คำแปล: แก้ที่ค่าใน data-en ของ element นั้น
+  - บาง element ใช้ data-en-aria สำหรับแปล aria-label
+  ============================================================
+-->
+<body>
+  <!-- Skip link for keyboard/screen-reader users -->
+  <a class="skip-link" href="#main" data-en="Skip to main content">ข้ามไปยังเนื้อหาหลัก</a>
+
+  <!-- ============================================================
+       NAVIGATION BAR (sticky)
+       ============================================================ -->
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a href="#hero" class="nav__brand">
+        <span class="nav__brand-name">Face &amp; Slim</span>
+        <span class="nav__brand-sub">by Chayapa · Hua Hin</span>
+      </a>
+
+      <!-- Language switch (always visible) -->
+      <div class="lang-switch" role="group" aria-label="เลือกภาษา / Choose language">
+        <button type="button" class="lang-switch__btn" data-lang-set="th" aria-pressed="true">TH</button>
+        <button type="button" class="lang-switch__btn" data-lang-set="en" aria-pressed="false">EN</button>
+      </div>
+
+      <button class="nav__toggle" id="navToggle" aria-label="เปิดเมนู" data-en-aria="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+
+      <div class="nav__menu" id="navMenu">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link" data-en="Home">หน้าแรก</a></li>
+          <li><a href="#programs" class="nav__link" data-en="Programs">โปรแกรม</a></li>
+          <li><a href="#results" class="nav__link" data-en="Results">ผลงาน</a></li>
+          <li><a href="#reviews" class="nav__link" data-en="Reviews">รีวิว</a></li>
+          <li><a href="#about" class="nav__link" data-en="About">เกี่ยวกับเรา</a></li>
+          <li><a href="#faq" class="nav__link" data-en="FAQ">FAQ</a></li>
+          <li><a href="#contact" class="nav__link" data-en="Contact">ติดต่อ</a></li>
+        </ul>
+        <!-- PLACEHOLDER: เปลี่ยน href ของปุ่ม LINE ทุกจุดเป็น LINE OA URL จริง -->
+        <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary nav__cta" target="_blank" rel="noopener" data-line data-en="Book via LINE">
+          จองคิวทาง LINE
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============================================================
+         SECTION 1 — HERO
+         ============================================================ -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-en="Face &amp; Slim by Chayapa · Hua Hin">Face &amp; Slim by Chayapa · หัวหิน</p>
+          <h1 class="hero__headline" data-en="Targeted body-contour care<br />for more confidence in your shape">ดูแลสัดส่วนเฉพาะจุด<br />ให้คุณมั่นใจกับรูปร่างมากขึ้น</h1>
+          <p class="hero__support" data-en="Personalized body-shaping and contouring massage programs by Face &amp; Slim by Chayapa in Hua Hin.">โปรแกรมนวดดูแลรูปร่างและกระชับสัดส่วนแบบเฉพาะบุคคล โดย Face &amp; Slim by Chayapa ในหัวหิน</p>
+
+          <div class="hero__cta">
+            <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary" target="_blank" rel="noopener" data-line data-en="Check availability on LINE">เช็กคิวว่างทาง LINE</a>
+            <a href="#programs" class="btn btn--secondary" data-en="View programs &amp; pricing">ดูโปรแกรมและราคา</a>
+          </div>
+
+          <ul class="hero__trust" aria-label="จุดเด่นของบริการ">
+            <li class="trust-point">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2-7 5v1h14v-1c0-3-3-5-7-5Z"/></svg>
+              <span data-en="Personalized care">ดูแลเป็นรายบุคคล</span>
+            </li>
+            <li class="trust-point">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2V3h-2v2H9V3H7Zm12 8H5v8h14v-8Z"/></svg>
+              <span data-en="By appointment">นัดหมายล่วงหน้า</span>
+            </li>
+            <li class="trust-point">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 2.2 6 2.2V11c0 3.9-2.5 7.4-6 8.8-3.5-1.4-6-4.9-6-8.8V6.4l6-2.2Z"/></svg>
+              <span data-en="Private treatment room">ห้องบริการเป็นส่วนตัว</span>
+            </li>
+            <li class="trust-point">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+              <span data-en="Based in Hua Hin">ให้บริการในหัวหิน</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- PLACEHOLDER: เปลี่ยนเป็นภาพจริงของร้าน/ผู้ให้บริการ (ดูวิธีใน README) -->
+        <div class="hero__media">
+          <div class="img-placeholder img-placeholder--hero" role="img" aria-label="ภาพบรรยากาศร้าน Face & Slim by Chayapa (ภาพตัวอย่าง — เปลี่ยนเป็นภาพจริงก่อนเผยแพร่)" data-en-aria="Face & Slim by Chayapa interior (sample image — replace before publishing)">
+            <span class="img-placeholder__label" data-en="Hero Image<br /><small>replace with a real photo</small>">Hero Image<br /><small>เปลี่ยนเป็นภาพจริง</small></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2 — จุดเด่นของร้าน
+         ============================================================ -->
+    <section class="section features" id="features">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="Why choose us">จุดเด่นของร้าน</p>
+          <h2 class="section__title" data-en="Care that understands your concerns">ดูแลอย่างเข้าใจในสิ่งที่คุณกังวล</h2>
+        </header>
+
+        <div class="grid grid--4">
+          <article class="card feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm0 2c-4 0-7 2-7 5v1h14v-1c0-3-3-5-7-5Z"/></svg>
+            </div>
+            <h3 class="card__title" data-en="Personalized care">ดูแลเฉพาะบุคคล</h3>
+            <p class="card__text" data-en="We tailor the areas and approach to suit each client's needs.">เลือกบริเวณและรูปแบบการดูแลให้เหมาะกับความต้องการของลูกค้าแต่ละคน</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 4a6 6 0 1 1 0 12 6 6 0 0 1 0-12Zm0 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>
+            </div>
+            <h3 class="card__title" data-en="Focus on problem areas">เน้นบริเวณที่กังวล</h3>
+            <p class="card__text" data-en="Ask about care for the tummy, upper arms, back, thighs or hips.">สามารถสอบถามการดูแลบริเวณหน้าท้อง ต้นแขน แผ่นหลัง ต้นขา หรือสะโพก</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3Zm0 2.2 6 2.2V11c0 3.9-2.5 7.4-6 8.8-3.5-1.4-6-4.9-6-8.8V6.4l6-2.2Z"/></svg>
+            </div>
+            <h3 class="card__title" data-en="A private space">พื้นที่เป็นส่วนตัว</h3>
+            <p class="card__text" data-en="A relaxing atmosphere, ideal for those who value privacy during treatment.">บรรยากาศผ่อนคลาย เหมาะสำหรับผู้ที่ต้องการความเป็นส่วนตัวระหว่างรับบริการ</p>
+          </article>
+
+          <article class="card feature-card">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M20 4h-3.2l-1.4-1.6A2 2 0 0 0 13.9 2h-3.8a2 2 0 0 0-1.5.4L7.2 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm-8 13a5 5 0 1 1 0-10 5 5 0 0 1 0 10Z"/></svg>
+            </div>
+            <h3 class="card__title" data-en="Easy booking">นัดหมายสะดวก</h3>
+            <p class="card__text" data-en="Ask about programs, pricing and availability directly via LINE or Facebook.">สอบถามโปรแกรม ราคา และคิวว่างได้โดยตรงผ่าน LINE หรือ Facebook</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 3 — โปรแกรมบริการ
+         ============================================================ -->
+    <section class="section section--alt programs" id="programs">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="Our programs">โปรแกรมบริการ</p>
+          <h2 class="section__title" data-en="Choose a program for the area you'd like to care for">เลือกโปรแกรมตามบริเวณที่คุณต้องการดูแล</h2>
+        </header>
+
+        <div class="grid grid--3">
+          <!-- Program 1 -->
+          <article class="card program-card">
+            <h3 class="card__title" data-en="Tummy &amp; waistline program">โปรแกรมดูแลหน้าท้องและรอบเอว</h3>
+            <p class="card__text" data-en="For those concerned about the tummy, waistline or sides, with the approach adjusted to suit each individual.">สำหรับผู้ที่กังวลบริเวณหน้าท้อง รอบเอว หรือด้านข้างลำตัว โดยปรับรูปแบบการดูแลตามความเหมาะสมของแต่ละบุคคล</p>
+            <ul class="program-card__meta">
+              <!-- PLACEHOLDER: ใส่ระยะเวลาและราคาจริง -->
+              <li><span data-en="Duration">ระยะเวลา</span><strong data-en="[duration] min">[ใส่ระยะเวลา] นาที</strong></li>
+              <li><span data-en="Price">ราคา</span><strong data-en="from [price] THB">เริ่มต้น [ใส่ราคา] บาท</strong></li>
+            </ul>
+            <!-- ปุ่ม LINE พร้อมข้อความ prefill (ประกอบใน script.js จาก data-line-message) -->
+            <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary btn--block" target="_blank" rel="noopener"
+               data-line data-line-message="สวัสดีค่ะ สนใจสอบถามโปรแกรมดูแลหน้าท้องและรอบเอวค่ะ" data-en="Ask about this program">สอบถามโปรแกรมนี้</a>
+          </article>
+
+          <!-- Program 2 -->
+          <article class="card program-card">
+            <h3 class="card__title" data-en="Upper arms &amp; back program">โปรแกรมต้นแขนและแผ่นหลัง</h3>
+            <p class="card__text" data-en="Care for the upper arms, back and sides — ideal for targeting specific areas.">ดูแลบริเวณต้นแขน แผ่นหลัง และช่วงข้างลำตัว เหมาะสำหรับผู้ที่ต้องการเน้นบริเวณเฉพาะจุด</p>
+            <ul class="program-card__meta">
+              <!-- PLACEHOLDER: ใส่ระยะเวลาและราคาจริง -->
+              <li><span data-en="Duration">ระยะเวลา</span><strong data-en="[duration] min">[ใส่ระยะเวลา] นาที</strong></li>
+              <li><span data-en="Price">ราคา</span><strong data-en="from [price] THB">เริ่มต้น [ใส่ราคา] บาท</strong></li>
+            </ul>
+            <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary btn--block" target="_blank" rel="noopener"
+               data-line data-line-message="สวัสดีค่ะ สนใจสอบถามโปรแกรมต้นแขนและแผ่นหลังค่ะ" data-en="Ask about this program">สอบถามโปรแกรมนี้</a>
+          </article>
+
+          <!-- Program 3 -->
+          <article class="card program-card">
+            <h3 class="card__title" data-en="Thighs &amp; hips program">โปรแกรมต้นขาและสะโพก</h3>
+            <p class="card__text" data-en="Care for the thighs, hips and lower body; choose the areas to focus on before your session.">ดูแลบริเวณต้นขา สะโพก และช่วงล่าง โดยเลือกบริเวณที่ต้องการเน้นก่อนรับบริการ</p>
+            <ul class="program-card__meta">
+              <!-- PLACEHOLDER: ใส่ระยะเวลาและราคาจริง -->
+              <li><span data-en="Duration">ระยะเวลา</span><strong data-en="[duration] min">[ใส่ระยะเวลา] นาที</strong></li>
+              <li><span data-en="Price">ราคา</span><strong data-en="from [price] THB">เริ่มต้น [ใส่ราคา] บาท</strong></li>
+            </ul>
+            <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary btn--block" target="_blank" rel="noopener"
+               data-line data-line-message="สวัสดีค่ะ สนใจสอบถามโปรแกรมต้นขาและสะโพกค่ะ" data-en="Ask about this program">สอบถามโปรแกรมนี้</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 4 — ขั้นตอนการใช้บริการ
+         ============================================================ -->
+    <section class="section steps" id="steps">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="How it works">ขั้นตอนการใช้บริการ</p>
+          <h2 class="section__title" data-en="Getting started is easy">เริ่มต้นดูแลตัวเองได้ง่าย ๆ</h2>
+        </header>
+
+        <ol class="steps__list">
+          <li class="step">
+            <span class="step__num" aria-hidden="true">1</span>
+            <h3 class="step__title" data-en="Ask via LINE">สอบถามทาง LINE</h3>
+            <p class="step__text" data-en="Tell us the areas you'd like to care for, convenient dates, and any questions.">แจ้งบริเวณที่ต้องการดูแล วันที่สะดวก และคำถามที่ต้องการสอบถาม</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">2</span>
+            <h3 class="step__title" data-en="Choose a program &amp; book">เลือกโปรแกรมและนัดหมาย</h3>
+            <p class="step__text" data-en="We'll suggest a program, duration, price and a suitable time slot.">ร้านแนะนำโปรแกรม ระยะเวลา ราคา และคิวที่เหมาะสม</p>
+          </li>
+          <li class="step">
+            <span class="step__num" aria-hidden="true">3</span>
+            <h3 class="step__title" data-en="Come in for your session">เข้ารับบริการ</h3>
+            <p class="step__text" data-en="Arrive at the shop at your booked time; please come 5–10 minutes early.">เดินทางมาที่ร้านตามเวลานัด และควรมาถึงก่อนเวลาประมาณ 5–10 นาที</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 — BEFORE & AFTER
+         PLACEHOLDER: รูปทั้งหมดเป็นภาพตัวอย่าง ต้องเปลี่ยนเป็นภาพจริงที่ได้รับ
+         อนุญาตจากเจ้าของภาพก่อนเผยแพร่ ห้ามใช้ภาพผลลัพธ์ปลอม
+         ============================================================ -->
+    <section class="section section--alt results" id="results">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="Results">ผลงาน</p>
+          <h2 class="section__title" data-en="Sample results from our clients">ตัวอย่างผลลัพธ์จากลูกค้าที่ใช้บริการ</h2>
+        </header>
+
+        <div class="grid grid--3 gallery" id="gallery">
+          <!-- 6 gallery items. ทุกภาพเป็น PLACEHOLDER — เปลี่ยน data-before / data-after
+               เป็น path ภาพจริง และแก้ข้อความให้ตรงกับเคสจริง (ดู README) -->
+
+          <!-- Item 1 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="หน้าท้องและรอบเอว" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณหน้าท้องและรอบเอว (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Tummy &amp; waistline">หน้าท้องและรอบเอว</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+
+          <!-- Item 2 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="ต้นแขน" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณต้นแขน (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Upper arms">ต้นแขน</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+
+          <!-- Item 3 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="แผ่นหลัง" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณแผ่นหลัง (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Back">แผ่นหลัง</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+
+          <!-- Item 4 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="ต้นขา" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณต้นขา (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Thighs">ต้นขา</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+
+          <!-- Item 5 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="สะโพก" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณสะโพก (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Hips">สะโพก</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+
+          <!-- Item 6 -->
+          <figure class="ba-item">
+            <button class="ba-item__btn" type="button"
+                    data-before="" data-after=""
+                    data-area="รอบเอวและด้านข้างลำตัว" data-sessions="[จำนวนครั้ง]" data-duration="[ระยะเวลา]"
+                    data-caption="ดูแลบริเวณรอบเอวและด้านข้างลำตัว (ภาพตัวอย่าง)">
+              <span class="ba-item__pair">
+                <span class="img-placeholder img-placeholder--ba"><span class="ba-tag">Before</span></span>
+                <span class="img-placeholder img-placeholder--ba img-placeholder--after"><span class="ba-tag ba-tag--after">After</span></span>
+              </span>
+            </button>
+            <figcaption class="ba-item__cap"><span data-en="Waistline">รอบเอว</span> · <span class="muted" data-en="sample">ภาพตัวอย่าง</span></figcaption>
+          </figure>
+        </div>
+
+        <p class="disclaimer" data-en="Individual results may vary depending on your body, lifestyle and the number of sessions. All photos should be published only with the owner's permission.">
+          ผลลัพธ์ของแต่ละบุคคลอาจแตกต่างกัน ขึ้นอยู่กับสภาพร่างกาย พฤติกรรม และจำนวนครั้งที่รับบริการ ภาพทั้งหมดควรได้รับอนุญาตจากเจ้าของภาพก่อนเผยแพร่
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 — REVIEWS
+         PLACEHOLDER: รีวิวทั้งหมดเป็นข้อความตัวอย่างชั่วคราว
+         ต้องเปลี่ยนเป็นรีวิวจริงก่อนเผยแพร่ ห้ามใช้รีวิวปลอม
+         ============================================================ -->
+    <section class="section reviews" id="reviews">
+      <div class="container">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="Reviews">รีวิว</p>
+          <h2 class="section__title" data-en="What our clients say">เสียงจากลูกค้าที่ไว้วางใจเรา</h2>
+        </header>
+
+        <div class="grid grid--3">
+          <blockquote class="card review-card">
+            <p class="review-card__text" data-en="“Wonderful care — everything was explained before we started. Private and very relaxing.”">“ดูแลดีมาก อธิบายรายละเอียดก่อนเริ่ม บรรยากาศเป็นส่วนตัวและรู้สึกผ่อนคลายค่ะ”</p>
+            <footer class="review-card__by" data-en="Client (sample)">ลูกค้า (ตัวอย่าง)</footer>
+          </blockquote>
+          <blockquote class="card review-card">
+            <p class="review-card__text" data-en="“Easy to ask questions, convenient booking, and they targeted the areas I was worried about.”">“สอบถามง่าย นัดคิวสะดวก และดูแลบริเวณที่กังวลได้ตรงจุดค่ะ”</p>
+            <footer class="review-card__by" data-en="Client (sample)">ลูกค้า (ตัวอย่าง)</footer>
+          </blockquote>
+          <blockquote class="card review-card">
+            <p class="review-card__text" data-en="“Clean shop, friendly owner, and detailed advice throughout.”">“ร้านสะอาด เจ้าของเป็นกันเอง และให้คำแนะนำอย่างละเอียดค่ะ”</p>
+            <footer class="review-card__by" data-en="Client (sample)">ลูกค้า (ตัวอย่าง)</footer>
+          </blockquote>
+          <blockquote class="card review-card">
+            <p class="review-card__text" data-en="“I loved the private, personal care — the program was adjusted to my concerns.”">“ประทับใจการดูแลแบบเป็นส่วนตัว ปรับโปรแกรมตามที่เรากังวลได้ค่ะ”</p>
+            <footer class="review-card__by" data-en="Client (sample)">ลูกค้า (ตัวอย่าง)</footer>
+          </blockquote>
+        </div>
+
+        <div class="reviews__cta">
+          <a href="https://www.facebook.com/p/Face-and-Slim-Hua-Hin-100063665375594/" class="btn btn--secondary" target="_blank" rel="noopener" data-en="See more reviews on Facebook">ดูรีวิวเพิ่มเติมบน Facebook</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7 — ABOUT
+         PLACEHOLDER: ห้ามสร้างประสบการณ์/ใบรับรองที่ไม่มีข้อมูลจริง
+         ============================================================ -->
+    <section class="section section--alt about" id="about">
+      <div class="container about__inner">
+        <!-- PLACEHOLDER: เปลี่ยนเป็นรูปเจ้าของร้าน/ผู้ให้บริการจริง -->
+        <div class="about__media">
+          <div class="img-placeholder img-placeholder--about" role="img" aria-label="ภาพผู้ให้บริการ Chayapa (ภาพตัวอย่าง — เปลี่ยนเป็นภาพจริง)" data-en-aria="Photo of Chayapa (sample image — replace with a real photo)">
+            <span class="img-placeholder__label" data-en="Practitioner photo<br /><small>replace with a real photo</small>">ภาพผู้ให้บริการ<br /><small>เปลี่ยนเป็นภาพจริง</small></span>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <p class="section__eyebrow" data-en="About">เกี่ยวกับเรา</p>
+          <h2 class="section__title" data-en="Cared for by Chayapa">ดูแลโดย Chayapa</h2>
+          <p class="about__text" data-en="Face &amp; Slim by Chayapa offers body-shaping and contouring massage in Hua Hin, with a focus on listening to each client's concerns, privacy, and care tailored to the individual.">Face &amp; Slim by Chayapa ให้บริการนวดดูแลรูปร่างและกระชับสัดส่วนในหัวหิน โดยให้ความสำคัญกับการรับฟังสิ่งที่ลูกค้ากังวล ความเป็นส่วนตัว และการดูแลที่เหมาะสมกับแต่ละบุคคล</p>
+          <dl class="about__facts">
+            <!-- PLACEHOLDER: เติมข้อมูลจริง หรือ ลบรายการที่ไม่มีข้อมูล -->
+            <div><dt data-en="Experience">ประสบการณ์</dt><dd data-en="[real years / details]">[ใส่จำนวนปีหรือรายละเอียดจริง]</dd></div>
+            <div><dt data-en="Training / certification">หลักสูตร / ใบรับรอง</dt><dd data-en="[real information]">[ใส่ข้อมูลจริง]</dd></div>
+            <div><dt data-en="Languages">ภาษาที่ให้บริการ</dt><dd data-en="[Thai / English / other]">[ภาษาไทย / English / อื่น ๆ]</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8 — FAQ (Accordion)
+         ============================================================ -->
+    <section class="section faq" id="faq">
+      <div class="container container--narrow">
+        <header class="section__head">
+          <p class="section__eyebrow" data-en="Frequently asked questions">คำถามที่พบบ่อย</p>
+          <h2 class="section__title" data-en="FAQ">FAQ</h2>
+        </header>
+
+        <div class="accordion">
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="How many sessions until I notice a change?">ต้องทำกี่ครั้งจึงจะเห็นความเปลี่ยนแปลง?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="The number of sessions varies from person to person. You're welcome to ask questions and get an initial assessment before choosing a program.">จำนวนครั้งที่เหมาะสมแตกต่างกันในแต่ละบุคคล สามารถสอบถามและประเมินความต้องการเบื้องต้นก่อนเลือกโปรแกรมได้</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Does the massage hurt?">การนวดเจ็บหรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="Sensations during treatment vary by area and by individual. If anything feels uncomfortable, you can let the practitioner know right away.">ความรู้สึกระหว่างรับบริการอาจแตกต่างกันตามบริเวณและแต่ละบุคคล หากรู้สึกไม่สบายสามารถแจ้งผู้ให้บริการได้ทันที</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="How should I prepare?">ต้องเตรียมตัวอย่างไร?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="Wear clothes that are easy to change out of, and share any relevant health information or symptoms before we begin.">ควรสวมเสื้อผ้าที่สะดวกต่อการเปลี่ยนชุด และแจ้งข้อมูลสุขภาพหรืออาการผิดปกติที่เกี่ยวข้องก่อนเริ่มบริการ</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Can pregnant clients or those with medical conditions book?">ผู้ที่ตั้งครรภ์หรือมีโรคประจำตัวใช้บริการได้หรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="Please share your health information before booking. Those who are pregnant, have a medical condition, or are undergoing treatment should consult a doctor first.">ควรแจ้งข้อมูลสุขภาพก่อนนัดหมาย ผู้ที่ตั้งครรภ์ มีโรคประจำตัว หรืออยู่ระหว่างการรักษาควรปรึกษาแพทย์ก่อนใช้บริการ</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Do I need to book in advance?">ต้องจองล่วงหน้าหรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="We recommend booking in advance so we can arrange a suitable time and prepare for your visit.">แนะนำให้จองล่วงหน้าเพื่อให้ร้านสามารถจัดเวลาและเตรียมบริการได้เหมาะสม</p></div>
+          </div>
+
+          <!-- PLACEHOLDER: เติมคำตอบจริงของร้าน 3 ข้อด้านล่างก่อนเผยแพร่ -->
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Do you accept male clients?">ร้านรับลูกค้าผู้ชายหรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="[the shop's real answer]">[ใส่คำตอบจริงของร้าน]</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Is parking available?">มีที่จอดรถหรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="[parking details]">[ใส่รายละเอียดที่จอดรถ]</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <h3 class="accordion__heading">
+              <button class="accordion__btn" type="button" aria-expanded="false">
+                <span data-en="Can I reschedule or cancel?">สามารถเลื่อนหรือยกเลิกนัดได้หรือไม่?</span>
+                <span class="accordion__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="accordion__panel"><p data-en="[reschedule and cancellation policy]">[ใส่นโยบายการเลื่อนและยกเลิกนัด]</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 9 — CONTACT & LOCATION
+         ============================================================ -->
+    <section class="section section--alt contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__info">
+          <p class="section__eyebrow" data-en="Contact">ติดต่อ</p>
+          <h2 class="section__title" data-en="Book &amp; find us">จองคิวและเดินทางมาหาเรา</h2>
+
+          <dl class="contact__list">
+            <div><dt data-en="Business">ชื่อร้าน</dt><dd>Face &amp; Slim by Chayapa</dd></div>
+            <div><dt data-en="Area">พื้นที่</dt><dd>Hua Hin, Prachuap Khiri Khan</dd></div>
+            <!-- PLACEHOLDER: เติมข้อมูลจริงทั้งหมดด้านล่าง -->
+            <div><dt data-en="Address">ที่อยู่</dt><dd data-en="[shop address]">[ใส่ที่อยู่ร้าน]</dd></div>
+            <div><dt data-en="Opening hours">เวลาเปิด</dt><dd data-en="[days and opening hours]">[ใส่วันและเวลาเปิดร้าน]</dd></div>
+            <div><dt data-en="Phone">โทรศัพท์</dt><dd><a href="tel:+66000000000" data-en="[phone number]">[ใส่เบอร์โทร]</a></dd></div>
+            <div><dt data-en="LINE">LINE</dt><dd><a href="https://line.me/R/ti/p/@yourlineid" target="_blank" rel="noopener" data-line data-en="[LINE ID / LINE OA]">[ใส่ LINE ID / LINE OA]</a></dd></div>
+            <div><dt data-en="Facebook">Facebook</dt><dd><a href="https://www.facebook.com/p/Face-and-Slim-Hua-Hin-100063665375594/" target="_blank" rel="noopener">Face and Slim Hua Hin</a></dd></div>
+          </dl>
+
+          <div class="contact__actions">
+            <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary" target="_blank" rel="noopener" data-line data-en="Book via LINE">จองคิวทาง LINE</a>
+            <a href="tel:+66000000000" class="btn btn--secondary" data-en="Call the shop">โทรหาร้าน</a>
+            <a href="https://maps.app.goo.gl/ihA2q7k1wxsFGLAYA" class="btn btn--secondary" target="_blank" rel="noopener" data-en="Open map">เปิดแผนที่</a>
+            <a href="https://www.facebook.com/p/Face-and-Slim-Hua-Hin-100063665375594/" class="btn btn--secondary" target="_blank" rel="noopener" data-en="View Facebook">ดู Facebook</a>
+          </div>
+        </div>
+
+        <div class="contact__map">
+          <div class="map-embed">
+            <iframe
+              title="แผนที่ร้าน Face & Slim by Chayapa, หัวหิน"
+              src="https://www.google.com/maps?q=12.5851145,99.9391581&z=17&output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FINAL CTA
+         ============================================================ -->
+    <section class="final-cta" id="final-cta">
+      <div class="container container--narrow">
+        <h2 class="final-cta__title" data-en="Not sure which program is right for you?">ยังไม่แน่ใจว่าโปรแกรมไหนเหมาะกับคุณ?</h2>
+        <p class="final-cta__text" data-en="Send us the areas you're concerned about and convenient dates via LINE for an initial consultation.">ส่งบริเวณที่คุณกังวลและวันที่สะดวกมาทาง LINE เพื่อสอบถามข้อมูลเบื้องต้นได้</p>
+        <a href="https://line.me/R/ti/p/@yourlineid" class="btn btn--primary btn--lg" target="_blank" rel="noopener" data-line data-en="Check availability on LINE">เช็กคิวว่างทาง LINE</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <p class="footer__name">Face &amp; Slim by Chayapa</p>
+        <p class="footer__loc">Hua Hin, Thailand</p>
+      </div>
+      <nav class="footer__links" aria-label="ลิงก์ส่วนท้าย">
+        <a href="https://line.me/R/ti/p/@yourlineid" target="_blank" rel="noopener" data-line>LINE</a>
+        <a href="https://www.facebook.com/p/Face-and-Slim-Hua-Hin-100063665375594/" target="_blank" rel="noopener">Facebook</a>
+        <a href="tel:+66000000000" data-en="[phone number]">[ใส่เบอร์โทร]</a>
+        <a href="#" data-en="Privacy Policy">Privacy Policy</a><!-- PLACEHOLDER: ลิงก์นโยบายความเป็นส่วนตัว -->
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <p class="footer__disclaimer" data-en="This is a body-care and relaxation service, not a medical diagnosis or treatment. Individual results may vary.">บริการนี้เป็นบริการดูแลรูปร่างและเพื่อความผ่อนคลาย ไม่ใช่การวินิจฉัยหรือการรักษาทางการแพทย์ ผลลัพธ์อาจแตกต่างกันในแต่ละบุคคล</p>
+      <p class="footer__copy">&copy; <span id="year">2026</span> Face &amp; Slim by Chayapa</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING MOBILE ACTIONS (sticky bottom bar, mobile only)
+       ============================================================ -->
+  <nav class="mobile-bar" aria-label="การติดต่อด่วน">
+    <a class="mobile-bar__item mobile-bar__item--line" href="https://line.me/R/ti/p/@yourlineid" target="_blank" rel="noopener" data-line aria-label="จองคิวทาง LINE" data-en-aria="Book via LINE">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 4 3.7 7.3 8.7 7.9.3.1.8.2.9.5.1.3.1.8 0 1.1l-.1.9c0 .3-.2 1 .9.5s5.8-3.4 7.9-5.8C21.5 14.5 22 12.8 22 11c0-4.4-4.5-8-10-8Z"/></svg>
+      <span>LINE</span>
+    </a>
+    <a class="mobile-bar__item" href="tel:+66000000000" aria-label="โทรหาร้าน" data-en-aria="Call the shop">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1l-2.2 2.2Z"/></svg>
+      <span data-en="Call">โทร</span>
+    </a>
+    <a class="mobile-bar__item" href="https://maps.app.goo.gl/ihA2q7k1wxsFGLAYA" target="_blank" rel="noopener" aria-label="เปิดแผนที่ร้าน" data-en-aria="Open map">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>
+      <span data-en="Map">แผนที่</span>
+    </a>
+  </nav>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" type="button" aria-label="กลับขึ้นด้านบน" data-en-aria="Back to top">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8l6 6-1.4 1.4L12 10.8 7.4 15.4 6 14z"/></svg>
+  </button>
+
+  <!-- ============================================================
+       LIGHTBOX (Before & After) — built without external libraries
+       ============================================================ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCap" hidden>
+    <div class="lightbox__overlay" data-close></div>
+    <div class="lightbox__content">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="ปิด" data-en-aria="Close" data-close>&times;</button>
+      <div class="lightbox__pair">
+        <figure class="lightbox__fig">
+          <div class="lightbox__img" id="lbBefore" role="img" aria-label="ภาพ Before"></div>
+          <figcaption>Before</figcaption>
+        </figure>
+        <figure class="lightbox__fig">
+          <div class="lightbox__img lightbox__img--after" id="lbAfter" role="img" aria-label="ภาพ After"></div>
+          <figcaption>After</figcaption>
+        </figure>
+      </div>
+      <div class="lightbox__meta" id="lightboxMeta">
+        <p id="lightboxCap"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
