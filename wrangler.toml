@@ -1,0 +1,7 @@
+name = "face-and-slim-chayapa"
+compatibility_date = "2026-07-01"
+
+# Static site: serve the repo's files directly (no Worker script needed).
+# index.html is served at "/".
+[assets]
+directory = "./"
