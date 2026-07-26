@@ -45,14 +45,6 @@ style.css    All styling and the color system (CSS variables)
 script.js    Interactivity — menu, accordion, lightbox, language switch
 ```
 
-## Run locally
-
-Open `index.html` directly in a browser, or serve it locally:
-
-```bash
-python3 -m http.server 8080   # then open http://localhost:8080
-```
-
 ## Deployment
 
 Static site — hosted on **Cloudflare Pages**, deployed from this repository. Any push to the
